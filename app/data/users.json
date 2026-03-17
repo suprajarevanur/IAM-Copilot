@@ -1,0 +1,145 @@
+[
+  {
+    "user_id": "U001",
+    "name": "John Doe",
+    "email": "john.doe@company.com",
+    "department": "Engineering",
+    "role": "Junior Developer",
+    "employment_status": "active",
+    "last_login_days_ago": 3,
+    "access": [
+      "github_repo",
+      "dev_database",
+      "production_database",
+      "aws_admin",
+      "hr_system"
+    ],
+    "account_created_days_ago": 180,
+    "role_changed_days_ago": null
+  },
+  {
+    "user_id": "U002",
+    "name": "Sarah Miller",
+    "email": "sarah.miller@company.com",
+    "department": "Human Resources",
+    "role": "HR Coordinator",
+    "employment_status": "active",
+    "last_login_days_ago": 52,
+    "access": [
+      "hr_system",
+      "payroll_system",
+      "employee_records",
+      "aws_admin",
+      "production_database"
+    ],
+    "account_created_days_ago": 400,
+    "role_changed_days_ago": null
+  },
+  {
+    "user_id": "U003",
+    "name": "Mike Chen",
+    "email": "mike.chen@company.com",
+    "department": "Finance",
+    "role": "Finance Analyst",
+    "employment_status": "active",
+    "last_login_days_ago": 1,
+    "access": [
+      "finance_system",
+      "payroll_system",
+      "hr_system",
+      "dev_database",
+      "github_repo"
+    ],
+    "account_created_days_ago": 220,
+    "role_changed_days_ago": 90
+  },
+  {
+    "user_id": "U004",
+    "name": "Emily Watson",
+    "email": "emily.watson@company.com",
+    "department": "Engineering",
+    "role": "Senior Developer",
+    "employment_status": "active",
+    "last_login_days_ago": 2,
+    "access": [
+      "github_repo",
+      "dev_database",
+      "production_database",
+      "aws_admin"
+    ],
+    "account_created_days_ago": 600,
+    "role_changed_days_ago": null
+  },
+  {
+    "user_id": "U005",
+    "name": "Robert Kim",
+    "email": "robert.kim@company.com",
+    "department": "Marketing",
+    "role": "Marketing Manager",
+    "employment_status": "active",
+    "last_login_days_ago": 78,
+    "access": [
+      "marketing_tools",
+      "analytics_dashboard",
+      "finance_system",
+      "hr_system",
+      "production_database"
+    ],
+    "account_created_days_ago": 350,
+    "role_changed_days_ago": 120
+  },
+  {
+    "user_id": "U006",
+    "name": "Lisa Park",
+    "email": "lisa.park@company.com",
+    "department": "IT",
+    "role": "IT Support",
+    "employment_status": "terminated",
+    "last_login_days_ago": 15,
+    "access": [
+      "active_directory",
+      "help_desk_system",
+      "dev_database",
+      "aws_admin",
+      "production_database"
+    ],
+    "account_created_days_ago": 500,
+    "role_changed_days_ago": null
+  },
+  {
+    "user_id": "U007",
+    "name": "David Brown",
+    "email": "david.brown@company.com",
+    "department": "Engineering",
+    "role": "DevOps Engineer",
+    "employment_status": "active",
+    "last_login_days_ago": 1,
+    "access": [
+      "aws_admin",
+      "production_database",
+      "dev_database",
+      "github_repo",
+      "monitoring_tools"
+    ],
+    "account_created_days_ago": 280,
+    "role_changed_days_ago": null
+  },
+  {
+    "user_id": "U008",
+    "name": "Anna Singh",
+    "email": "anna.singh@company.com",
+    "department": "Legal",
+    "role": "Legal Counsel",
+    "employment_status": "active",
+    "last_login_days_ago": 5,
+    "access": [
+      "legal_docs",
+      "hr_system",
+      "finance_system",
+      "employee_records",
+      "aws_admin"
+    ],
+    "account_created_days_ago": 190,
+    "role_changed_days_ago": null
+  }
+]

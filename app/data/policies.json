@@ -1,0 +1,46 @@
+{
+  "stale_account_threshold_days": 30,
+  "terminated_account_grace_days": 0,
+  "role_change_review_days": 30,
+  "sensitive_systems": [
+    "production_database",
+    "aws_admin",
+    "payroll_system",
+    "employee_records",
+    "finance_system"
+  ],
+  "role_access_rules": {
+    "Junior Developer": {
+      "allowed": ["github_repo", "dev_database"],
+      "forbidden": ["production_database", "aws_admin", "hr_system", "payroll_system", "finance_system"]
+    },
+    "Senior Developer": {
+      "allowed": ["github_repo", "dev_database", "production_database", "aws_admin"],
+      "forbidden": ["hr_system", "payroll_system", "finance_system"]
+    },
+    "HR Coordinator": {
+      "allowed": ["hr_system", "employee_records", "payroll_system"],
+      "forbidden": ["production_database", "aws_admin", "dev_database", "github_repo"]
+    },
+    "Finance Analyst": {
+      "allowed": ["finance_system", "payroll_system"],
+      "forbidden": ["production_database", "aws_admin", "dev_database", "github_repo", "hr_system"]
+    },
+    "Marketing Manager": {
+      "allowed": ["marketing_tools", "analytics_dashboard"],
+      "forbidden": ["production_database", "aws_admin", "finance_system", "hr_system"]
+    },
+    "IT Support": {
+      "allowed": ["active_directory", "help_desk_system"],
+      "forbidden": ["production_database", "payroll_system", "finance_system"]
+    },
+    "DevOps Engineer": {
+      "allowed": ["aws_admin", "production_database", "dev_database", "github_repo", "monitoring_tools"],
+      "forbidden": ["hr_system", "payroll_system", "finance_system"]
+    },
+    "Legal Counsel": {
+      "allowed": ["legal_docs", "employee_records"],
+      "forbidden": ["production_database", "aws_admin", "dev_database", "github_repo"]
+    }
+  }
+}
