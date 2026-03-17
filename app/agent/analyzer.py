@@ -12,7 +12,6 @@ import os
 
 load_dotenv()
 
-# Using Groq instead of OpenAI — completely free!
 client = Groq(api_key=os.getenv("GROQ_API_KEY"))
 MODEL = os.getenv("MODEL_NAME", "llama3-8b-8192")
 

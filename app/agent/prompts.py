@@ -1,7 +1,3 @@
-# prompts.py
-# These are the instructions we give the AI
-# Think of it like a job description for your AI analyst
-
 SYSTEM_PROMPT = """
 You are a Senior IAM (Identity and Access Management) Security Analyst
 with 10 years of experience in enterprise cybersecurity.

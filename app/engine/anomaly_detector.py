@@ -1,8 +1,3 @@
-# anomaly_detector.py
-# This is the brain that finds security problems in user access data
-# Think of it like a security analyst reading through a spreadsheet
-# and highlighting anything suspicious
-
 import json
 from dataclasses import dataclass, field
 from typing import List
@@ -37,8 +32,7 @@ def detect_anomalies(users: list, policies: dict) -> List[Anomaly]:
         last_login = user["last_login_days_ago"]
         role_changed = user["role_changed_days_ago"]
 
-        # ── CHECK 1: Terminated users with active access ──────────────
-        # Most critical risk — fired employee who can still log in
+        
         if status == "terminated":
             anomalies.append(Anomaly(
                 user_id=uid,
@@ -53,8 +47,7 @@ def detect_anomalies(users: list, policies: dict) -> List[Anomaly]:
                                "IT and HR for emergency account deprovisioning."
             ))
 
-        # ── CHECK 2: Stale accounts ───────────────────────────────────
-        # Accounts not used in 30+ days are a security risk
+        
         elif last_login > stale_threshold:
             anomalies.append(Anomaly(
                 user_id=uid,
@@ -68,8 +61,7 @@ def detect_anomalies(users: list, policies: dict) -> List[Anomaly]:
                                "If no response in 5 days, suspend account."
             ))
 
-        # ── CHECK 3: Over-privileged accounts ─────────────────────────
-        # Does this person have access they shouldn't have?
+        
         if role in role_rules:
             forbidden = role_rules[role].get("forbidden", [])
             violations = [s for s in access if s in forbidden]
@@ -87,8 +79,7 @@ def detect_anomalies(users: list, policies: dict) -> List[Anomaly]:
                     recommendation=f"Remove access to: {', '.join(violations)}."
                 ))
 
-        # ── CHECK 4: Orphaned access after role change ────────────────
-        # When someone changes roles, old access should be removed
+        
         if role_changed and role_changed <= 90:
             if role in role_rules:
                 allowed = role_rules[role].get("allowed", [])
@@ -107,7 +98,7 @@ def detect_anomalies(users: list, policies: dict) -> List[Anomaly]:
                         recommendation="Remove all access not required for current role."
                     ))
 
-        # ── CHECK 5: Sensitive system exposure ────────────────────────
+        
         sensitive_exposure = [s for s in access if s in sensitive_systems]
         non_sensitive_roles = ["Marketing Manager", "Legal Counsel", "HR Coordinator"]
 
